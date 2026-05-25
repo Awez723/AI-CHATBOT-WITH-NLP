@@ -1,0 +1,50 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey"],
+      "responses": [
+        "hey 🙂",
+        "hello",
+        "hi there"
+      ]
+    },
+
+    {
+      "tag": "college",
+      "patterns": ["college name", "your college","college"],
+      "responses": [
+        "this chatbot is made for CODTECH college",
+        "welcome to CODTECH college"
+      ]
+    },
+
+    {
+      "tag": "courses",
+      "patterns": ["courses", "subjects"],
+      "responses": [
+        "python and ai courses are available",
+        "students can learn coding subjects here"
+      ]
+    },
+
+    {
+      "tag": "fees",
+      "patterns": ["fees", "fee structure"],
+      "responses": [
+        "you can ask in office about fees",
+        "fee details are available in office"
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye"],
+      "responses": [
+        "bye 🙂",
+        "see you",
+        "take care"
+      ]
+    }
+  ]
+}
